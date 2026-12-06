@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>안수집사회 정기 모임 회계보고 (FY2027) | KCPC Ordained Deacons Treasurer's Report</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", "Malgun Gothic", sans-serif; background:#F5F2EA; color:#1c1c1c; }
+  .wrap { max-width:560px; margin:0 auto; padding:0 14px 28px; }
+  header { background:#111; color:#fff; padding:20px 16px 16px; margin:0 -14px; }
+  .eyebrow { color:#D9A441; font-size:11px; letter-spacing:2px; font-weight:700; }
+  header h1 { font-size:21px; margin-top:6px; line-height:1.35; }
+  .hsub { color:#cfc9ba; font-size:13px; margin-top:5px; }
+  .langrow { margin-top:12px; }
+  .langbtn { background:#F26A1B; color:#fff; border:0; border-radius:999px; padding:6px 14px; font-size:12.5px; font-weight:700; cursor:pointer; }
+  .card { background:#fff; border:1px solid #E7E2D6; border-radius:18px; padding:18px 16px; margin-top:14px; }
+  .bal-k { font-size:12.5px; color:#6d675a; font-weight:700; letter-spacing:.4px; }
+  .bal-v { font-size:40px; font-weight:800; margin:4px 0 10px; }
+  .flow { border-top:1px solid #EFEAE0; }
+  .flow div { display:flex; justify-content:space-between; padding:7px 0; font-size:14.5px; border-bottom:1px solid #EFEAE0; }
+  .flow div:last-child { border-bottom:0; font-weight:800; }
+  .flow .amt { font-variant-numeric:tabular-nums; }
+  h2 { font-size:16.5px; margin-bottom:10px; display:flex; align-items:center; gap:8px; }
+  h2::before { content:""; width:5px; height:18px; background:#F26A1B; border-radius:3px; display:inline-block; }
+  table { width:100%; border-collapse:collapse; font-size:14.5px; }
+  th { text-align:left; color:#6d675a; font-size:12.5px; padding:6px 4px; border-bottom:2px solid #E7E2D6; }
+  td { padding:8px 4px; border-bottom:1px solid #EFEAE0; font-variant-numeric:tabular-nums; }
+  td.r, th.r { text-align:right; }
+  tr.total td { font-weight:800; border-bottom:0; border-top:2px solid #E7E2D6; }
+  .chips { display:flex; flex-wrap:wrap; gap:6px; }
+  .chip { background:#F5F2EA; border:1px solid #E7E2D6; border-radius:999px; padding:5px 11px; font-size:13.5px; }
+  .chip span { color:#6d675a; font-size:12px; margin-left:4px; }
+  .meta { font-size:14px; margin-top:12px; line-height:1.55; }
+  .note { font-size:13.5px; line-height:1.65; color:#3d3a33; }
+  .bankbox { background:#111; color:#fff; border-radius:14px; padding:14px 16px; margin-top:12px; display:flex; justify-content:space-between; align-items:center; }
+  .bankbox .bk { font-size:12px; color:#cfc9ba; }
+  .bankbox .bv { font-size:21px; font-weight:800; }
+  .lrow { display:flex; justify-content:space-between; gap:10px; padding:9px 0; border-bottom:1px solid #EFEAE0; }
+  .lrow:last-child { border-bottom:0; }
+  .ld { font-size:12px; color:#6d675a; white-space:nowrap; padding-top:2px; min-width:36px; }
+  .lm { flex:1; min-width:0; }
+  .lt { font-size:14.5px; font-weight:600; }
+  .ls { font-size:12.5px; color:#6d675a; margin-top:1px; }
+  .la { text-align:right; white-space:nowrap; }
+  .lamt { font-size:14.5px; font-weight:700; font-variant-numeric:tabular-nums; }
+  .lamt.plus { color:#1E7B34; }
+  .lbal { font-size:11.5px; color:#6d675a; font-variant-numeric:tabular-nums; }
+  .cap { font-size:12.5px; color:#6d675a; margin-top:8px; line-height:1.55; }
+  footer { background:#111; color:#fff; margin:18px -14px -28px; padding:18px 16px 22px; text-align:center; }
+  footer .fo { font-size:13.5px; font-weight:700; }
+  footer .fm { color:#D9A441; font-size:12.5px; margin-top:3px; }
+  footer .fc { color:#8f897c; font-size:11.5px; margin-top:10px; }
+  body.en .en-name { display:none; }
+  details.card summary { list-style:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; }
+  details.card summary::-webkit-details-marker { display:none; }
+  details.card summary h2 { margin-bottom:0; }
+  .tgl { font-size:12.5px; color:#F26A1B; font-weight:700; }
+  details.card #ledger { margin-top:10px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">FY2027 ORDAINED DEACONS</div>
+    <h1 data-en="Ordained Deacons Regular Meeting — Treasurer's Report">안수집사회 정기 모임 회계보고</h1>
+    <div class="hsub"><span data-en="December 6, 2026 · Young Min Ma, Treasurer">2026년 12월 6일 · 마영민 회계</span></div>
+    <div class="langrow"><button class="langbtn" id="langBtn">EN · English</button></div>
+  </header>
+
+  <div class="card">
+    <div class="bal-k" data-en="BALANCE (FY2027, AS OF DEC 5, 2026)">회계 현황 (FY2027 · 2026년 12월 5일 기준)</div>
+    <div class="bal-v">$4,310.07</div>
+    <div class="flow">
+      <div><span data-en="FY2026 carryover">FY2026 마감 잔액 이월</span><span class="amt">$1,433.01</span></div>
+      <div><span data-en="Income (dues received)">들어온 것 (회비 납부)</span><span class="amt">$4,030.00</span></div>
+      <div><span data-en="Expenses">나간 것 (지출)</span><span class="amt">$1,152.94</span></div>
+      <div><span data-en="Balance">잔액</span><span class="amt">$4,310.07</span></div>
+    </div>
+    <div class="bankbox">
+      <div><div class="bk">TOTAL CHECKING (…6489)</div><div class="bk" data-en="Bank balance · confirmed Dec 3, 2026">은행 잔액 · 2026년 12월 3일 확인</div></div>
+      <div class="bv">$5,302.01</div>
+    </div>
+    <p class="note" style="margin-top:12px;" data-en="The $991.94 difference from the bank balance is the difference between expenses of $1,152.94 not yet paid out of the account (regular meeting and condolence settlements), income of $146.00 awaiting settlement, and the $15.00 bank fee already paid out (covered personally by the treasurer).">은행 잔액과의 차이 $991.94는 아직 계좌에서 나가지 않은 지출 $1,152.94(정기모임·조의금 정산 건)와 정산 대기 중인 수입 $146.00, 그리고 이미 계좌에서 나간 은행 수수료 $15.00(본인 부담)의 차이입니다.</p>
+  </div>
+
+  <div class="card">
+    <h2 data-en="Expenses">지출 내역</h2>
+    <table>
+      <tr><th data-en="Date">집행일</th><th data-en="Item">항목</th><th class="r" data-en="Amount">금액</th></tr>
+      <tr><td>12/01/2026</td><td data-en="Ordained Deacons Regular Meeting">안수집사 정기모임</td><td class="r">$88.11</td></tr>
+      <tr><td>12/05/2026</td><td data-en="Ordained Deacons Regular Meeting">안수집사 정기모임</td><td class="r">$16.85</td></tr>
+      <tr><td>12/05/2026</td><td data-en="Condolence gift">조의금</td><td class="r">$100.00</td></tr>
+      <tr><td>12/06/2026</td><td data-en="Ordained Deacons Regular Meeting">안수집사 정기모임</td><td class="r">$947.98</td></tr>
+      <tr class="total"><td></td><td>Total</td><td class="r">$1,152.94</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2 data-en="Dues received — 31 members · $4,030">회비 납부 명단 (31명 · $4,030)</h2>
+    <div class="chips" id="payerChips">
+    <span class="chip"><span data-en="Minshik Kang">강민식</span> <span class="en-name">Minshik Kang</span></span>
+    <span class="chip"><span data-en="Youngjun Kwon">권영준</span> <span class="en-name">Youngjun Kwon</span></span>
+    <span class="chip"><span data-en="David Kim">김덕호</span> <span class="en-name">David Kim</span></span>
+    <span class="chip"><span data-en="Paul D Kim">김동현</span> <span class="en-name">Paul D Kim</span></span>
+    <span class="chip"><span data-en="Mark Kim">김마크</span> <span class="en-name">Mark Kim</span></span>
+    <span class="chip"><span data-en="Sung Duk Kim">김성덕</span> <span class="en-name">Sung Duk Kim</span></span>
+    <span class="chip"><span data-en="James Yonwang Kim">김연왕</span> <span class="en-name">James Yonwang Kim</span></span>
+    <span class="chip"><span data-en="Byung Chun Kim">김인</span> <span class="en-name">Byung Chun Kim</span></span>
+    <span class="chip"><span data-en="Jae Sung Kim">김재성</span> <span class="en-name">Jae Sung Kim</span></span>
+    <span class="chip"><span data-en="Timothy J Kim">김주동</span> <span class="en-name">Timothy J Kim</span></span>
+    <span class="chip"><span data-en="John Y. Ro">노영호</span> <span class="en-name">John Y. Ro</span></span>
+    <span class="chip"><span data-en="Young Min Ma">마영민</span> <span class="en-name">Young Min Ma</span></span>
+    <span class="chip"><span data-en="Sung Jun Park">박성준</span> <span class="en-name">Sung Jun Park</span></span>
+    <span class="chip"><span data-en="Sung Oui Suh">서성의</span> <span class="en-name">Sung Oui Suh</span></span>
+    <span class="chip"><span data-en="Taeseok Seo">서태석</span> <span class="en-name">Taeseok Seo</span></span>
+    <span class="chip"><span data-en="Min Kyu Song">송민규</span> <span class="en-name">Min Kyu Song</span></span>
+    <span class="chip"><span data-en="Cheol Woo Shin">신철우</span> <span class="en-name">Cheol Woo Shin</span></span>
+    <span class="chip"><span data-en="Andrew S. Ahn">안세균</span> <span class="en-name">Andrew S. Ahn</span></span>
+    <span class="chip"><span data-en="Timothy Y. Oh">오영호</span> <span class="en-name">Timothy Y. Oh</span></span>
+    <span class="chip"><span data-en="Kenneth Seth Hammontree">오진웅</span> <span class="en-name">Kenneth Seth Hammontree</span></span>
+    <span class="chip"><span data-en="Kyounghun Lee">이경훈</span> <span class="en-name">Kyounghun Lee</span></span>
+    <span class="chip"><span data-en="Byoung Jun Lee">이병준</span> <span class="en-name">Byoung Jun Lee</span></span>
+    <span class="chip"><span data-en="Henry S. Lee">이수경</span> <span class="en-name">Henry S. Lee</span></span>
+    <span class="chip"><span data-en="Sean Lee">이승열</span> <span class="en-name">Sean Lee</span></span>
+    <span class="chip"><span data-en="Jay Sung Lee">이재성</span> <span class="en-name">Jay Sung Lee</span></span>
+    <span class="chip"><span data-en="Joo Han Lee">이주한</span> <span class="en-name">Joo Han Lee</span></span>
+    <span class="chip"><span data-en="Tae Yong Lee">이태영</span> <span class="en-name">Tae Yong Lee</span></span>
+    <span class="chip"><span data-en="James Youngcheol Chang">장영철</span> <span class="en-name">James Youngcheol Chang</span></span>
+    <span class="chip"><span data-en="Joseph Chung">정요셉</span> <span class="en-name">Joseph Chung</span></span>
+    <span class="chip"><span data-en="Thomas Cho">조태홍</span> <span class="en-name">Thomas Cho</span></span>
+    <span class="chip"><span data-en="Dave H. Choi">최혜웅</span> <span class="en-name">Dave H. Choi</span></span>
+  </div>
+    <p class="meta"><span data-en="Dues: $130 per member · By payment method: Zeffy 17 · Zelle 13 · Check 1">회비 1인 $130 · 결제 방법별: Zeffy 17명 · Zelle 13명 · 수표 1명</span></p>
+  </div>
+
+  <details class="card">
+    <summary><h2 data-en="All transactions">전체 거래 내역</h2><span class="tgl" data-en="Tap to expand">눌러서 펼치기</span></summary>
+    <div id="ledger">
+    <div class="lrow"><div class="ld">이월</div><div class="lm"><div class="lt"><span data-en="FY2026 closing balance carried over">FY2026 마감 잔액 이월</span></div></div><div class="la"><div class="lamt">$1,433.01</div></div></div>
+    <div class="lrow"><div class="ld">10/19</div><div class="lm"><div class="lt"><span data-en="Membership dues">정기 회비</span></div><div class="ls"><span data-en="Zeffy payout · Young Min Ma">Zeffy 정산 · 마영민</span></div></div><div class="la"><div class="lamt plus">+$130.00</div><div class="lbal"><span data-en="Balance">잔액</span> $1,563.01</div></div></div>
+    <div class="lrow"><div class="ld">10/26</div><div class="lm"><div class="lt"><span data-en="Membership dues">정기 회비</span></div><div class="ls"><span data-en="Zeffy payout · Dave Choi · Joseph Chung">Zeffy 정산 · 최혜웅 · 정요셉</span></div></div><div class="la"><div class="lamt plus">+$260.00</div><div class="lbal"><span data-en="Balance">잔액</span> $1,823.01</div></div></div>
+    <div class="lrow"><div class="ld">11/2</div><div class="lm"><div class="lt"><span data-en="Membership dues">정기 회비</span></div><div class="ls"><span data-en="Zeffy payout · Mark Kim · Seth Hammontree">Zeffy 정산 · 김기찬 · 오진웅</span></div></div><div class="la"><div class="lamt plus">+$260.00</div><div class="lbal"><span data-en="Balance">잔액</span> $2,083.01</div></div></div>
+    <div class="lrow"><div class="ld">11/16</div><div class="lm"><div class="lt"><span data-en="Membership dues">정기 회비</span></div><div class="ls"><span data-en="Zeffy payout · 7 members">Zeffy 정산 · 7명분</span></div></div><div class="la"><div class="lamt plus">+$910.00</div><div class="lbal"><span data-en="Balance">잔액</span> $2,993.01</div></div></div>
+    <div class="lrow"><div class="ld">11/16</div><div class="lm"><div class="lt"><span data-en="Membership dues">정기 회비</span></div><div class="ls"><span data-en="Sung Oui Suh · Zelle">서성의 · Zelle</span></div></div><div class="la"><div class="lamt plus">+$130.00</div><div class="lbal"><span data-en="Balance">잔액</span> $3,123.01</div></div></div>
+    <div class="lrow"><div class="ld">11/18</div><div class="lm"><div class="lt"><span data-en="Membership dues">정기 회비</span></div><div class="ls"><span data-en="Henry S. Lee · Zelle">이수경 · Zelle</span></div></div><div class="la"><div class="lamt plus">+$130.00</div><div class="lbal"><span data-en="Balance">잔액</span> $3,253.01</div></div></div>
+    <div class="lrow"><div class="ld">11/18</div><div class="lm"><div class="lt"><span data-en="Membership dues">정기 회비</span></div><div class="ls"><span data-en="Taeseok Seo · Check">서태석 · 수표</span></div></div><div class="la"><div class="lamt plus">+$130.00</div><div class="lbal"><span data-en="Balance">잔액</span> $3,383.01</div></div></div>
+    <div class="lrow"><div class="ld">11/23</div><div class="lm"><div class="lt"><span data-en="Membership dues">정기 회비</span></div><div class="ls"><span data-en="Zeffy payout · 4 members">Zeffy 정산 · 4명분</span></div></div><div class="la"><div class="lamt plus">+$520.00</div><div class="lbal"><span data-en="Balance">잔액</span> $3,903.01</div></div></div>
+    <div class="lrow"><div class="ld">11/23</div><div class="lm"><div class="lt"><span data-en="Membership dues">정기 회비</span></div><div class="ls"><span data-en="Sung Jun Park · Zelle">박성준 · Zelle</span></div></div><div class="la"><div class="lamt plus">+$130.00</div><div class="lbal"><span data-en="Balance">잔액</span> $4,033.01</div></div></div>
+    <div class="lrow"><div class="ld">11/24</div><div class="lm"><div class="lt"><span data-en="Membership dues">정기 회비</span></div><div class="ls"><span data-en="Minshik Kang · Zelle">강민식 · Zelle</span></div></div><div class="la"><div class="lamt plus">+$130.00</div><div class="lbal"><span data-en="Balance">잔액</span> $4,163.01</div></div></div>
+    <div class="lrow"><div class="ld">11/24</div><div class="lm"><div class="lt"><span data-en="Membership dues">정기 회비</span></div><div class="ls"><span data-en="Kyounghun Lee · Zelle">이경훈 · Zelle</span></div></div><div class="la"><div class="lamt plus">+$130.00</div><div class="lbal"><span data-en="Balance">잔액</span> $4,293.01</div></div></div>
+    <div class="lrow"><div class="ld">11/24</div><div class="lm"><div class="lt"><span data-en="Membership dues">정기 회비</span></div><div class="ls"><span data-en="Tae Yong Lee · Zelle">이태영 · Zelle</span></div></div><div class="la"><div class="lamt plus">+$130.00</div><div class="lbal"><span data-en="Balance">잔액</span> $4,423.01</div></div></div>
+    <div class="lrow"><div class="ld">11/24</div><div class="lm"><div class="lt"><span data-en="Membership dues">정기 회비</span></div><div class="ls"><span data-en="James Yonwang Kim · Zelle">김연왕 · Zelle</span></div></div><div class="la"><div class="lamt plus">+$130.00</div><div class="lbal"><span data-en="Balance">잔액</span> $4,553.01</div></div></div>
+    <div class="lrow"><div class="ld">11/25</div><div class="lm"><div class="lt"><span data-en="Membership dues">정기 회비</span></div><div class="ls"><span data-en="Sung Duk Kim · Zelle">김성덕 · Zelle</span></div></div><div class="la"><div class="lamt plus">+$130.00</div><div class="lbal"><span data-en="Balance">잔액</span> $4,683.01</div></div></div>
+    <div class="lrow"><div class="ld">11/25</div><div class="lm"><div class="lt"><span data-en="Membership dues">정기 회비</span></div><div class="ls"><span data-en="Timothy Y. Oh · Zelle">오영호 · Zelle</span></div></div><div class="la"><div class="lamt plus">+$130.00</div><div class="lbal"><span data-en="Balance">잔액</span> $4,813.01</div></div></div>
+    <div class="lrow"><div class="ld">11/27</div><div class="lm"><div class="lt"><span data-en="Membership dues">정기 회비</span></div><div class="ls"><span data-en="Timothy J Kim · Zelle">김주동 · Zelle</span></div></div><div class="la"><div class="lamt plus">+$130.00</div><div class="lbal"><span data-en="Balance">잔액</span> $4,943.01</div></div></div>
+    <div class="lrow"><div class="ld">11/27</div><div class="lm"><div class="lt"><span data-en="Membership dues">정기 회비</span></div><div class="ls"><span data-en="Sean Lee · Zelle">이승열 · Zelle</span></div></div><div class="la"><div class="lamt plus">+$130.00</div><div class="lbal"><span data-en="Balance">잔액</span> $5,073.01</div></div></div>
+    <div class="lrow"><div class="ld">11/30</div><div class="lm"><div class="lt"><span data-en="Membership dues">정기 회비</span></div><div class="ls"><span data-en="Byoung Jun Lee · Zelle">이병준 · Zelle</span></div></div><div class="la"><div class="lamt plus">+$130.00</div><div class="lbal"><span data-en="Balance">잔액</span> $5,203.01</div></div></div>
+    <div class="lrow"><div class="ld">12/1</div><div class="lm"><div class="lt"><span data-en="Regular Meeting">안수집사 정기모임</span></div><div class="ls"><span data-en="Costco snacks & drinks">Costco 간식·음료</span></div></div><div class="la"><div class="lamt">-$88.11</div><div class="lbal"><span data-en="Balance">잔액</span> $5,114.90</div></div></div>
+    <div class="lrow"><div class="ld">12/3</div><div class="lm"><div class="lt"><span data-en="Membership dues">정기 회비</span></div><div class="ls"><span data-en="Youngjun Kwon · Zelle">권영준 · Zelle</span></div></div><div class="la"><div class="lamt plus">+$130.00</div><div class="lbal"><span data-en="Balance">잔액</span> $5,244.90</div></div></div>
+    <div class="lrow"><div class="ld">12/5</div><div class="lm"><div class="lt"><span data-en="Regular Meeting">안수집사 정기모임</span></div><div class="ls"><span data-en="Giant coffee">Giant 커피</span></div></div><div class="la"><div class="lamt">-$16.85</div><div class="lbal"><span data-en="Balance">잔액</span> $5,228.05</div></div></div>
+    <div class="lrow"><div class="ld">12/5</div><div class="lm"><div class="lt"><span data-en="Condolence gift">조의금</span></div></div><div class="la"><div class="lamt">-$100.00</div><div class="lbal"><span data-en="Balance">잔액</span> $5,128.05</div></div></div>
+    <div class="lrow"><div class="ld">12/6</div><div class="lm"><div class="lt"><span data-en="Regular Meeting">안수집사 정기모임</span></div><div class="ls"><span data-en="Willard's BBQ meal">Willard's BBQ 식사</span></div></div><div class="la"><div class="lamt">-$947.98</div><div class="lbal"><span data-en="Balance">잔액</span> $4,180.07</div></div></div>
+  </div>
+    <p class="cap" data-en="Listed by bank settlement date. Dues received total $4,030; $3,900 has settled into the account and $130 is awaiting settlement.">은행 정산일 기준입니다. 회비 납부 총액 $4,030 중 $3,900이 계좌에 정산됐고 $130은 정산 대기 중입니다.</p>
+  </details>
+
+  <footer>
+    <div class="fo">FY2027 KCPC Ordained Deacons Leadership</div>
+    <div class="fm">Deacon.mng@kcpc.org</div>
+    <div class="fc">© 2026 Young Ma Studio</div>
+  </footer>
+</div>
+
+<script>
+var lang = "ko";
+function render() {
+  var en = lang === "en";
+  document.body.classList.toggle("en", en);
+  document.querySelectorAll("[data-en]").forEach(function(el){
+    if (!el.getAttribute("data-ko")) el.setAttribute("data-ko", el.textContent);
+    el.textContent = en ? el.getAttribute("data-en") : el.getAttribute("data-ko");
+  });
+  document.getElementById("langBtn").textContent = en ? "\uD55C\uAD6D\uC5B4 \u00B7 KO" : "EN \u00B7 English";
+  document.documentElement.lang = en ? "en" : "ko";
+}
+document.getElementById("langBtn").addEventListener("click", function(){ lang = lang === "ko" ? "en" : "ko"; render(); });
+</script>
+</body>
+</html>

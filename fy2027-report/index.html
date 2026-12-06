@@ -126,8 +126,8 @@
     <p class="meta"><span data-en="Dues: $130 per member · By payment method: Zeffy 17 · Zelle 13 · Check 1">회비 1인 $130 · 결제 방법별: Zeffy 17명 · Zelle 13명 · 수표 1명</span></p>
   </div>
 
-  <details class="card">
-    <summary><h2 data-en="All transactions">전체 거래 내역</h2><span class="tgl" data-en="Tap to expand">눌러서 펼치기</span></summary>
+  <details class="card" id="txBox">
+    <summary><h2 data-en="All transactions">전체 거래 내역</h2><span class="tgl" id="txTgl">눌러서 펼치기</span></summary>
     <div id="ledger">
     <div class="lrow"><div class="ld" data-en="Carryover">이월</div><div class="lm"><div class="lt"><span data-en="FY2026 closing balance carried over">FY2026 마감 잔액 이월</span></div></div><div class="la"><div class="lamt">$1,433.01</div></div></div>
     <div class="lrow"><div class="ld">10/19</div><div class="lm"><div class="lt"><span data-en="Membership dues">정기 회비</span></div><div class="ls"><span data-en="Zeffy payout · Young Min Ma">Zeffy 정산 · 마영민</span></div></div><div class="la"><div class="lamt plus">+$130.00</div><div class="lbal"><span data-en="Balance">잔액</span> $1,563.01</div></div></div>
@@ -175,7 +175,10 @@ function render() {
   });
   document.getElementById("langBtn").textContent = en ? "\uD55C\uAD6D\uC5B4 \u00B7 KO" : "EN \u00B7 English";
   document.documentElement.lang = en ? "en" : "ko";
+  syncTgl();
 }
+function syncTgl(){ var b = document.getElementById("txBox"), t = document.getElementById("txTgl"); if (!b || !t) return; var en = lang === "en"; t.textContent = b.open ? (en ? "Tap to collapse" : "\uB20C\uB7EC\uC11C \uB2EB\uAE30") : (en ? "Tap to expand" : "\uB20C\uB7EC\uC11C \uD3BC\uCE58\uAE30"); }
+document.getElementById("txBox").addEventListener("toggle", syncTgl);
 document.getElementById("langBtn").addEventListener("click", function(){ lang = lang === "ko" ? "en" : "ko"; render(); });
 </script>
 </body>
